@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Awesome Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+        rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+        crossorigin="anonymous">
+    <style>
+        .img{
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+    </style>
+  </head>
+  <body class="d-flex flex-column vh-100">
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+         <div class="container justify-content-center">
+            <div class="navbar-brand mx-auto text-center" href="#">
+                    <h1 class="col">My Awesome Gallery</h1>
+                    <h6 style=" font-size: 1.2rem;">A collection of beautiful photos using Bootstrap.</h6>
+            </div>
+         </div>
+    </nav>
+    </header>
+
+    <main class="flex-grow-1 d-flex justify-content-center align-items-center py-5">
+    <div class="container">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4 justify-content-center">
+        <div class="col">
+            <img src="https://picsum.photos/id/101/400/300" class="img img-fluid" alt="Image 1"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/102/400/300" class="img img-fluid" alt="Image 2"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/103/400/300" class="img img-fluid" alt="Image 3"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/104/400/300" class="img img-fluid" alt="Image 4"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/106/400/300" class="img img-fluid" alt="Image 5"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/108/400/300" class="img img-fluid" alt="Image 6"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/110/400/300" class="img img-fluid" alt="Image 7"></div>
+        <div class="col">
+            <img src="https://picsum.photos/id/111/400/300" class="img img-fluid" alt="Image 8"></div>
+        </div>
+    </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-4"> 
+        <div class="container"> © 2025 Pimpakarn Wuthiweroj. All rights reserved.</div> 
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
